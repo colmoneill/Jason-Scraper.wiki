@@ -20,7 +20,7 @@ $ . venv/bin/activate
 * pytz==2014.10
 * wsgiref==0.1.2
 
-other way to to aquire these inside a virtual env:
+other way to to aquire these inside a virtual env:   
 $ pip install flask   
 $ pip install pymongo   
 $ pip install pytz   
