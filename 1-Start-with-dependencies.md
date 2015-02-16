@@ -1,6 +1,7 @@
 # Jason-Scraper wiki
 
 ### Install a python virtual env
+[why?](http://www.zdnet.com/article/why-choose-a-virtual-environment/)   ok?
 one method would be to create a dedicated /venvs/ folder somewhere where you can find it again, an other is to create your virtual environments inside each project repo.
 Whatever method you use, you can initiate a virtual env like this:
 
