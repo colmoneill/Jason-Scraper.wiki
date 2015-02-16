@@ -4,9 +4,9 @@
 one method would be to create a dedicated /venvs/ folder somewhere where you can find it again, an other is to create your virtual environments inside each project repo.
 Whatever method you use, you can initiate a virtual env like this:
 
-$ virtualenv 'name_of_venv-in_this_case-venv'
-$ . venv/bin/activate
-(venv) pip install -r requirements.txt
+$ virtualenv 'name_of_venv-in_this_case-venv'   
+$ . venv/bin/activate   
+(venv) pip install -r requirements.txt   
 
 
 ### List of python dependencies for the app to run for legibility in this wiki.
@@ -21,7 +21,7 @@ $ . venv/bin/activate
 * wsgiref==0.1.2
 
 other way to to aquire these inside a virtual env:
-$ pip install flask
-$ pip install pymongo
-$ pip install pytz
+$ pip install flask   
+$ pip install pymongo   
+$ pip install pytz   
 
