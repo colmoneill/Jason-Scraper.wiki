@@ -1,7 +1,3 @@
-### ?
+### templates
 
-Flask templates, and bits I don't undersand yet.
-
-All the best,
-
-C
+Jinja2 templates, http://jinja.pocoo.org/docs/dev/
