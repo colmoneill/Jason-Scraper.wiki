@@ -25,6 +25,7 @@ optional fields:
 required fields:
 - artist name (from A.L.)
 - images (from A.L.) with metadata (from A.L.) 
+- artist key image (not displayed on single artist page but on artists page)
 optional fields:
 - 'wysiwyg' info text
 - <del>'wysiwyg' bio text </del>
@@ -42,7 +43,14 @@ list of pages on the front-end:
 5. about
 
 pages 1, 2 & 3 all repurpose exhibition infos
-page 5 is static, need to decide if we give dynamic abilities to this page in the back-end.
+page 5 -
 
-Structure & style mockup webiste
+##Structure & style mockup webiste
 http://www.rodolpho.virgilejanssen.com - home page & current 
+http://www.rodolpho.virgilejanssen.com/exhibition.php - past : exhibition key image for current & previous year
+http://www.rodolpho.virgilejanssen.com/upcoming.php - upcoming : no exhibition key image. Link to something ?
+http://www.rodolpho.virgilejanssen.com/single_exhibition.php - single exhibition
+http://www.rodolpho.virgilejanssen.com/group_exhibtion.php - group exhibition
+http://www.rodolpho.virgilejanssen.com/artists.php - artists : displays all artists with artist key image
+http://www.rodolpho.virgilejanssen.com/david_adamo.php - single artist
+http://www.rodolpho.virgilejanssen.com/about.php - gallery 
