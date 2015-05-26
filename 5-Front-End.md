@@ -12,5 +12,5 @@ There is 3 different grids depending on the view port : 5 columns (1300px > 950p
 The elements should be in a div with the class _container_.    
 elements classes exemple: .col5__span2of3    
 Meaning: In a grid of 5 columns, the element, nested inside a 3 columns div, spans over 2 columns.    
-use : <div class="col5__span2of3 col4__span2of4 col2__span2of2 image-grid">    
+`use : <div class="col5__span2of3 col4__span2of4 col2__span2of2 image-grid">  `  
 the class _.last_ can be added if the div is span over the last column (no-right margin) or the mixin _@include last_ can be added in the element style (for instance if the div spans only over the last column at certain breakpoints)     
